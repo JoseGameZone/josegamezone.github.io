@@ -276,11 +276,11 @@ function show(name){
   const support='<button class="soft" data-modal="support">Contact support</button>';
   let html='';
   if(name==='security'){
-    html='<div class="kicker">'+icon('shield')+'Account safety</div><h2 id="dialogTitle">Watch for fake accounts</h2><p>Someone using our name or photo may send you a new message. Check with us in your usual Messenger conversation before sending money or personal information.</p><p>Keep your password and one-time codes private.</p><div class="dialogTools">'+support+done+'</div>';
+    html='<div class="kicker">'+icon('shield')+'Account safety</div><h2 id="dialogTitle">Watch for fake accounts</h2><p>Someone using our name or photo and pretending to be us may send you a message. Check with us in your usual Messenger and Telegram conversation before sending money or personal information.</p><p>Keep your password and one-time codes private.</p><div class="dialogTools">'+support+done+'</div>';
   }else if(name==='support'){
     const names=['Text support','Telegram updates','Facebook page'];
     const handles=['(940) 465-7243','@'+contacts[1].split('/').pop(),contacts[2].split('/').pop()];
-    html='<div class="kicker">'+icon('support')+'Jose GameZone</div><h2 id="dialogTitle">Support</h2><p>Need help? Text us or use your usual Messenger chat.</p>'+
+    html='<div class="kicker">'+icon('support')+'Jose GameZone</div><h2 id="dialogTitle">Support</h2><p>Need help? Text us or use your usual Messenger and Telegram chat.</p>'+
       [0,2,1].map(i=>'<a href="'+contacts[i]+'" '+(i?'target="_blank" rel="noopener noreferrer"':'')+' class="contact">'+icon(['chat','telegram','facebook'][i])+'<div><strong>'+names[i]+'</strong><small>'+handles[i]+'</small></div><span aria-hidden="true">↗</span></a>').join('')+
       '<p class="minor"><strong>Quick heads-up</strong><br>We’re working on more self-service options. Our team is still here whenever you need help.</p>'+done;
   }else return;
